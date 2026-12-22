@@ -18,5 +18,4 @@ int main(){
   pass(m,n);
   printf("form main value: a=%d , b=%d",m,n);
   return 0; 
-  
 }
